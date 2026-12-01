@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Entries>
+    <!-- ========================= -->
+    <!-- Menus and buttons -->
+    <!-- ========================= -->
+    <Entry Id="challenge_player_menu_item">
+        <String xml:lang="en-US">Challenge</String>
+    </Entry>
+
+    <Entry Id="challenge_player_menu_item_desc">
+        <String xml:lang="en-US">Challenge this player to a friendly contest.</String>
+    </Entry>
+
+    <Entry Id="challenge_menu_title">
+        <String xml:lang="en-US">Challenge</String>
+    </Entry>
+
+    <Entry Id="challenge_arm_wrestling">
+        <String xml:lang="en-US">Arm Wrestling</String>
+    </Entry>
+
+    <Entry Id="challenge_arm_wrestling_desc">
+        <String xml:lang="en-US">Press the attack key faster than your opponent to push their arm down.</String>
+    </Entry>
+
+    <!-- {0} = target -->
+    <Entry Id="challenge_invite_sent">
+        <String xml:lang="en-US">Challenge sent to {0}.</String>
+    </Entry>
+
+    <Entry Id="challenge_invite_title">
+        <String xml:lang="en-US">Challenge Invitation</String>
+    </Entry>
+
+    <Entry Id="challenge_accept_desc">
+        <String xml:lang="en-US">Accept the challenge.</String>
+    </Entry>
+
+    <Entry Id="challenge_decline_desc">
+        <String xml:lang="en-US">Decline the challenge.</String>
+    </Entry>
+
+    <!-- ========================= -->
+    <!-- Invitation -->
+    <!-- ========================= -->
+    <!-- {0} = player who ignored -->
+    <Entry Id="challenge_ignored_by">
+        <String xml:lang="en-US">{0} ~r~ignored ~s~your challenge.</String>
+    </Entry>
+
+    <Entry Id="challenge_invite_expired">
+        <String xml:lang="en-US">~r~The challenge invitation has expired.</String>
+    </Entry>
+
+    <!-- ========================= -->
+    <!-- Errors -->
+    <!-- ========================= -->
+    <Entry Id="challenge_invalid">
+        <String xml:lang="en-US">~r~That challenge is not available.</String>
+    </Entry>
+
+    <Entry Id="challenge_self">
+        <String xml:lang="en-US">~r~You can't challenge yourself.</String>
+    </Entry>
+
+    <Entry Id="challenge_already_invited">
+        <String xml:lang="en-US">~r~You have already sent or received a challenge recently.</String>
+    </Entry>
+
+    <Entry Id="challenge_already_playing">
+        <String xml:lang="en-US">~r~You're already taking part in a challenge.</String>
+    </Entry>
+
+    <!-- {0} = target -->
+    <Entry Id="challenge_target_invited">
+        <String xml:lang="en-US">~r~{0} has already been challenged.</String>
+    </Entry>
+
+    <!-- {0} = target -->
+    <Entry Id="challenge_target_playing">
+        <String xml:lang="en-US">~r~{0} is already taking part in a challenge.</String>
+    </Entry>
+
+    <Entry Id="challenge_target_offline">
+        <String xml:lang="en-US">~r~The player has disconnected.</String>
+    </Entry>
+
+    <Entry Id="challenge_invalid_state">
+        <String xml:lang="en-US">~r~You can't do that right now.</String>
+    </Entry>
+
+    <Entry Id="challenge_invalid_state_job">
+        <String xml:lang="en-US">~r~You can't take part in a challenge while on duty.</String>
+    </Entry>
+
+    <!-- ========================= -->
+    <!-- Arm wrestling -->
+    <!-- ========================= -->
+    <Entry Id="challenge_arm_wrestling_help">
+        <String xml:lang="en-US">~b~Arm Wrestling~n~~s~Push your opponent's arm down before they push yours.</String>
+    </Entry>
+
+    <Entry Id="challenge_arm_wrestling_press">
+        <String xml:lang="en-US">Tap as fast as you can.</String>
+    </Entry>
+
+    <Entry Id="challenge_arm_wrestling_force">
+        <String xml:lang="en-US">FORCE</String>
+    </Entry>
+
+    <!-- {0} = opponent -->
+    <Entry Id="challenge_arm_wrestling_won">
+        <String xml:lang="en-US">You ~g~won ~s~an ~y~arm wrestling ~s~match against {0}!</String>
+    </Entry>
+
+    <!-- {0} = opponent -->
+    <Entry Id="challenge_arm_wrestling_lost">
+        <String xml:lang="en-US">You ~r~lost ~s~an ~y~arm wrestling ~s~match against {0}!</String>
+    </Entry>
+
+    <!-- {0} = winner, {1} = loser -->
+    <Entry Id="challenge_arm_wrestling_nearby_won">
+        <String xml:lang="en-US">{0} ~g~won~s~ an arm wrestling match against {1}.</String>
+    </Entry>
+
+    <Entry Id="challenge_bet">
+        <String xml:lang="en-US">Bet</String>
+    </Entry>
+
+    <!-- {0} = min, {1} = max -->
+    <Entry Id="challenge_bet_desc">
+        <String xml:lang="en-US">Choose how much both players wager. Minimum {0}, maximum {1}.</String>
+    </Entry>
+
+    <!-- {0} = min, {1} = max -->
+    <Entry Id="challenge_invalid_bet">
+        <String xml:lang="en-US">~r~The bet must be between {0} and {1}.</String>
+    </Entry>
+
+    <Entry Id="challenge_not_enough_money">
+        <String xml:lang="en-US">~r~You don't have enough money for that bet.</String>
+    </Entry>
+
+    <!-- {0} = target -->
+    <Entry Id="challenge_target_cannot_afford">
+        <String xml:lang="en-US">~r~{0} doesn't have enough money for that bet.</String>
+    </Entry>
+
+    <!-- {0} = inviter, {1} = bet -->
+    <Entry Id="challenge_invited_bet">
+        <String xml:lang="en-US">~g~{0}~s~ bet ~g~{1}~s~</String>
+    </Entry>
+
+    <!-- {0} = amount -->
+    <Entry Id="challenge_bet_won">
+        <String xml:lang="en-US">You won ~g~{0}~s~ from the arm wrestling bet.</String>
+    </Entry>
+
+    <!-- {0} = amount -->
+    <Entry Id="challenge_bet_lost">
+        <String xml:lang="en-US">You lost ~r~{0}~s~ in the arm wrestling bet.</String>
+    </Entry>
+
+    <Entry Id="challenge_canceled_moved">
+        <String xml:lang="en-US">~r~The challenge was canceled because you moved.</String>
+    </Entry>
+
+    <Entry Id="challenge_canceled_damaged">
+        <String xml:lang="en-US">~r~The challenge was canceled because you were attacked.</String>
+    </Entry>
+
+    <Entry Id="challenge_canceled_disconnected">
+        <String xml:lang="en-US">~r~The challenge was canceled because a player disconnected.</String>
+    </Entry>
+</Entries>
