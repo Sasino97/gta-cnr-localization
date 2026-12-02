@@ -8124,8 +8124,12 @@
     </Entry>
 
     <Entry Id="storage_hs_take_item_success_message">
-        <String xml:lang="en-US">You took {0} ~p~{1} ~s~from your house storage.</String>
-        <String xml:lang="de-DE">Du hast {0} ~p~{1} ~s~aus deinem Hauslager genommen.</String>
+        <String xml:lang="en-US">You took {0} ~p~{1} ~s~from the house storage.</String>
+        <String xml:lang="de-DE">Du hast {0} ~p~{1} ~s~aus dem Hauslager genommen.</String>
+    </Entry>
+
+    <Entry Id="storage_burglary_cooldown">
+        <String xml:lang="en-US">You cannot steal from this property again yet. Lay low for a while.</String>
     </Entry>
 
     <!-- ================================= -->
