@@ -215,25 +215,47 @@
     </Entry>
 
     <Entry Id="menu_error_item">
-        <String xml:lang="en-US">~r~Error!</String>
-        <String xml:lang="ru-RU">~r~Ошибка!</String>
-        <String xml:lang="nl-NL">~r~Fout!</String>
-        <String xml:lang="fr-FR">~r~Erreur!</String>
-        <String xml:lang="hi-Latn">~r~Error!</String>
-        <String xml:lang="de-DE">~r~Fehler!</String>
-        <String xml:lang="cs-CZ">~r~Chyba!</String>
-        <String xml:lang="it-IT">~r~Errore!</String>
-        <String xml:lang="id-ID">~r~Error!</String>
-        <String xml:lang="lv-LV">~r~Kļūda!</String>
-        <String xml:lang="no-NO">~r~Feil!</String>
-        <String xml:lang="sv-SE">~r~Error!</String>
-        <String xml:lang="es-ES">~r~Error!</String>
-        <String xml:lang="pt-BR">~r~Erro!</String>
-        <String xml:lang="vi-VN">~r~Lỗi!</String>
-        <String xml:lang="sr-RS">~r~Greška!</String>
-        <String xml:lang="et-EE">~r~Tõrge!</String>
-        <String xml:lang="pl-PL">~r~Błąd!</String>
+        <String xml:lang="en-US">Error</String>
+        <String xml:lang="ru-RU">Ошибка</String>
+        <String xml:lang="nl-NL">Fout</String>
+        <String xml:lang="fr-FR">Erreur</String>
+        <String xml:lang="hi-Latn">Error</String>
+        <String xml:lang="de-DE">Fehler</String>
+        <String xml:lang="cs-CZ">Chyba</String>
+        <String xml:lang="it-IT">Errore</String>
+        <String xml:lang="id-ID">Error</String>
+        <String xml:lang="lv-LV">Kļūda</String>
+        <String xml:lang="no-NO">Feil</String>
+        <String xml:lang="sv-SE">Error</String>
+        <String xml:lang="es-ES">Error</String>
+        <String xml:lang="pt-BR">Erro</String>
+        <String xml:lang="vi-VN">Lỗi</String>
+        <String xml:lang="sr-RS">Greška</String>
+        <String xml:lang="et-EE">Tõrge</String>
+        <String xml:lang="pl-PL">Błąd</String>
     </Entry>
+
+    <Entry Id="main_error_item_punctuated">
+        <String xml:lang="en-US">Error!</String>
+        <String xml:lang="ru-RU">Ошибка!</String>
+        <String xml:lang="nl-NL">Fout!</String>
+        <String xml:lang="fr-FR">Erreur!</String>
+        <String xml:lang="hi-Latn">Error!</String>
+        <String xml:lang="de-DE">Fehler!</String>
+        <String xml:lang="cs-CZ">Chyba!</String>
+        <String xml:lang="it-IT">Errore!</String>
+        <String xml:lang="id-ID">Error!</String>
+        <String xml:lang="lv-LV">Kļūda!</String>
+        <String xml:lang="no-NO">Feil!</String>
+        <String xml:lang="sv-SE">Error!</String>
+        <String xml:lang="es-ES">Error!</String>
+        <String xml:lang="pt-BR">Erro!</String>
+        <String xml:lang="vi-VN">Lỗi!</String>
+        <String xml:lang="sr-RS">Greška!</String>
+        <String xml:lang="et-EE">Tõrge!</String>
+        <String xml:lang="pl-PL">Błąd!</String>
+    </Entry>
+
 
     <Entry Id="attention">
         <String xml:lang="en-US">Attention</String>
@@ -3141,5 +3163,53 @@
         <String xml:lang="pt-BR">DESATIVADO</String>
         <String xml:lang="et-EE">KEELATUD</String>
         <String xml:lang="pl-PL">WYŁĄCZONY</String>
+    </Entry>
+
+    <Entry Id="main_custom_crosshair_customize_your_crosshair">
+        <String xml:lang="en-US">Customize your crosshair</String>
+    </Entry>
+
+    <Entry Id="main_custom_crosshair_custom_color">
+        <String xml:lang="en-US">Custom color</String>
+    </Entry>
+
+    <Entry Id="main_hide_hud_you_enabled_immersive_mode_press_to">
+        <String xml:lang="en-US">You enabled ~p~immersive mode~s~. Press {0} to disable it.</String>
+    </Entry>
+
+    <Entry Id="main_hide_hud_you_disabled_immersive_mode">
+        <String xml:lang="en-US">You disabled ~p~immersive mode~s~.</String>
+    </Entry>
+
+    <Entry Id="main_hide_hud_you_ve_hidden_the_chat_press">
+        <String xml:lang="en-US">You've ~p~hidden the chat~s~. Press {0} to restore it.</String>
+    </Entry>
+
+    <Entry Id="main_hide_hud_you_ve_restored_the_chat_press">
+        <String xml:lang="en-US">You've ~p~restored the chat~s~. Press {0} to hide it.</String>
+    </Entry>
+
+    <Entry Id="main_keybind_quick_actions">
+        <String xml:lang="en-US">Quick Actions</String>
+    </Entry>
+
+    <Entry Id="main_phone_menu_emergency_alert_extreme">
+        <String xml:lang="en-US">~r~EMERGENCY ALERT: EXTREME</String>
+    </Entry>
+
+    <Entry Id="main_no_vehicle_zone_you_can_t_use_vehicles_in">
+        <String xml:lang="en-US">You can't ~r~use vehicles~s~ in this area.</String>
+    </Entry>
+
+    <Entry Id="main_custom_crosshair_input_a_custom_color_in_the">
+        <String xml:lang="en-US">Input a custom color in the hex format. You can Google ''color picker''.\n~y~Example: ~s~#20b04d</String>
+    </Entry>
+
+    <Entry Id="main_phone_menu_a_well_prepared_group_of_anarchists">
+        <String xml:lang="en-US">A well-prepared group of ~r~anarchists ~s~ has taken over the whole ~b~State of San Andreas ~s~under their control, and they have declared a purge. Please stay at home, barricade all windows and doors, and do not participate in the purge.</String>
+    </Entry>
+
+    <Entry Id="main_phone_menu_set_a_destination_on_the_map">
+        <String xml:lang="en-US">{0} Set a ~y~destination on the map~s~ first.~n~~o~{1}</String>
     </Entry>
 </Entries>
