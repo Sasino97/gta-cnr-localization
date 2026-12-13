@@ -232,5 +232,7 @@ Text can also be highlighted with the `(C)(/C)` tags.
 
 ## Help
 
+See [CONTRIBUTING.md](CONTRIBUTING.md) for commit and pull request conventions.
+
 You can use the guide in the thread "Using GitHub Desktop for translations" for step-by-step guidance. 
 If you are unsure about a translation or validator error, ask a translator on our [Discord](https://discord.gg/cnr).
