@@ -1998,6 +1998,31 @@
         <String xml:lang="de-DE">{0} ~s~hat {1} ~s~aus {4} {2} {3} getötet</String>
     </Entry>
 
+    <!-- {0} = Ammo type abbreviation (for example: AP) -->
+    <Entry Id="kill_msg_ammo_type">
+        <String xml:lang="en-US">~y~({0} rounds)~s~</String>
+    </Entry>
+
+    <Entry Id="kill_msg_ammo_ap">
+        <String xml:lang="en-US">AP</String>
+    </Entry>
+
+    <Entry Id="kill_msg_ammo_incendiary">
+        <String xml:lang="en-US">INC</String>
+    </Entry>
+
+    <Entry Id="kill_msg_ammo_fmj">
+        <String xml:lang="en-US">FMJ</String>
+    </Entry>
+
+    <Entry Id="kill_msg_ammo_hollowpoint">
+        <String xml:lang="en-US">HP</String>
+    </Entry>
+
+    <Entry Id="kill_msg_ammo_tracer">
+        <String xml:lang="en-US">TRACER</String>
+    </Entry>
+
     <!-- nullnull{0} = Job name (for example: Police Officer) -->
     <Entry Id="menu_revenge_invalid_job">
         <String xml:lang="en-US">~r~You can't take revenge on other players as a {0}.</String>
