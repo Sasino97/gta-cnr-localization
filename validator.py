@@ -6,6 +6,7 @@ import xml.dom.minidom
 import xml.sax
 import xml.sax.xmlreader
 import re
+from collections import Counter
 from dataclasses import dataclass, field
 from typing import TypeVar, Optional
 import lib.gta_text_formatting
@@ -487,6 +488,8 @@ class Validator:
                 pos = (start_position[0],
                        start_position[1] + text.rfind(unneeded_variables[-1]))
                 Validator.print_error(f"Found too many variables: {', '.join(unneeded_variables)}", path1, pos)
+        if len(found_variables) == len(info.required_variables) and Counter(found_variables) != Counter(info.required_variables):
+            Validator.print_error(f"Variables differ from en-US: found {', '.join(sorted(found_variables))}, expected {', '.join(sorted(info.required_variables))}", path1, start_position)
         if len(text) == 0:
             Validator.print_error("Found empty translation", path1, start_position)
         text_without_formatting = re.sub(SHORT_GTA_FORMAT_REGEX, "", text)
