@@ -216,7 +216,6 @@ Text can also be highlighted with the `(C)(/C)` tags.
 - French (France): `fr-FR`
 - Dutch (Netherlands): `nl-NL`
 - Czech (Czechia) `cs-CZ`
-- Danish (Denmark) `da-DK`
 - Italian (Italy): `it-IT`
 - Spanish (Spain): `es-ES`
 - Portuguese (Brazil): `pt-BR`
